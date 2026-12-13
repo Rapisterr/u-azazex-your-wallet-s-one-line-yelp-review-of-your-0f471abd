@@ -1,0 +1,10 @@
+Build ONE make.fun entry (entry 1) and STOP before submitting — the monitor submits.
+Bounty: u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd
+"Your Wallet's One-Line Yelp Review of Your Spending".
+Single line, at most 199 characters, English: a Yelp-style review in which a
+tired wallet rates the person who owns it, star-rating energy, specifics only
+a wallet would know. Criteria: wit, wallet's voice, specificity, joke landing.
+Generate candidate lines, blind-judge them with a fresh reviewer, build only
+from the winner. main.py writes the line to /output/entry.txt and prints it.
+GitHub-backed: public repo required, with About, badges and bounty link.
+Do NOT bundle or submit; report line, commit SHA and repo URL.
